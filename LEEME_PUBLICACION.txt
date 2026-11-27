@@ -1,0 +1,41 @@
+ÓPTICAS KINO — PAQUETE PWA
+==========================
+
+Este paquete prepara la versión instalable (PWA) de la plataforma existente.
+
+URL actual de Google Apps Script:
+https://script.google.com/macros/s/AKfycbwLx8pFYVRw46I3HAgSAjjuEluW7qkUv6MIpo0sFgY2dDRrrlbBeySflLi6-35y-LThZg/exec
+
+CONTENIDO
+- index.html: contenedor que abre el sistema actual.
+- manifest.webmanifest: nombre, apariencia e iconos de la aplicación.
+- service-worker.js: permite instalar la carcasa PWA y NO almacena datos de pacientes.
+- icon-192.png e icon-512.png: iconos basados en el último logo enviado (fondo negro).
+- logo-plataforma.png: logo de encabezado con fondo blanco.
+
+IMPORTANTE
+Este paquete NO está publicado todavía. No es un APK ni un archivo IPA.
+Para instalar como PWA, estos archivos deben estar publicados en un hosting HTTPS
+(por ejemplo GitHub Pages). La publicación requiere iniciar sesión y autorizar
+la creación de un repositorio/carga de archivos; no se ha realizado desde aquí.
+
+PUBLICAR GRATIS CON GITHUB PAGES
+1. Inicia sesión en GitHub y crea un repositorio nuevo llamado: opticas-kino-app
+2. Configúralo como público.
+3. Sube TODOS los archivos de esta carpeta a la raíz del repositorio (no subas la carpeta contenedora).
+4. En Settings > Pages, en "Build and deployment", selecciona "Deploy from a branch".
+5. Selecciona la rama main y la carpeta /(root), y guarda.
+6. Espera a que GitHub Pages muestre la URL publicada. Debe ser HTTPS.
+7. Abre esa URL en el celular.
+
+INSTALAR
+Android (Chrome): abre la URL publicada > menú ⋮ > "Instalar aplicación" o "Añadir a pantalla principal".
+iPhone (Safari): abre la URL publicada > botón Compartir > "Añadir a pantalla de inicio".
+
+LIMITACIONES Y SEGURIDAD
+- La plataforma requiere internet; esta PWA no hace que Google Sheets funcione sin conexión.
+- El iframe carga la aplicación de Apps Script. Si Google bloquea la inserción en iframe por políticas
+  del navegador o de Apps Script, esta envoltura no podrá mostrarla y habrá que adaptar el despliegue.
+- La PWA no cambia permisos de Google Apps Script ni protege por sí sola el enlace. Mantén el enlace
+  privado y verifica que el acceso de la Web App esté configurado de forma segura.
+- No almacena en caché páginas de Google ni datos de pacientes.

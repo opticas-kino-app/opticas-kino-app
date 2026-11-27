@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Plataforma de gestión empresarial de Ópticas Kino">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <title>Ópticas Kino</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin:0; width:100%; height:100%; background:#fff; font-family:Arial,sans-serif; }
+    .top { height:54px; display:flex; align-items:center; justify-content:center; background:#fff; border-bottom:1px solid #e8e8e8; }
+    .top img { height:42px; max-width:90%; object-fit:contain; }
+    main { height:calc(100% - 54px); }
+    iframe { border:0; width:100%; height:100%; display:block; background:#fff; }
+    .fallback { padding:18px; text-align:center; font-size:14px; color:#333; }
+    .fallback a { color:#c90000; font-weight:bold; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <img src="./logo-plataforma.png" alt="Ópticas Kino">
+  </header>
+  <main>
+    <iframe src="https://script.google.com/macros/s/AKfycbwLx8pFYVRw46I3HAgSAjjuEluW7qkUv6MIpo0sFgY2dDRrrlbBeySflLi6-35y-LThZg/exec" title="Sistema de gestión Ópticas Kino" allow="clipboard-read; clipboard-write"></iframe>
+    <noscript><div class="fallback">Activa JavaScript para utilizar la plataforma.</div></noscript>
+  </main>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js').catch(console.error));
+    }
+  </script>
+</body>
+</html>
